@@ -2,7 +2,7 @@
 
 ## Vilken version använder du?
 
-**Be On Time finns på App Store för iPhone och iPad (3.0.6 och 3.0.7) samt på Google Play för Android (3.0.6).** Hjälpen nedan beskriver den nuvarande appen med kompatibla koduppdateringar. En hämtad koduppdatering kan börja gälla först nästa gång appen startas om, och vissa förbättringar kan bli tillgängliga vid olika tidpunkter på iOS och Android.
+**Be On Time finns på App Store för iPhone och iPad (3.0.6, 3.0.7 och 3.0.8) samt på Google Play för Android (3.0.6).** Hjälpen nedan beskriver den nuvarande appen med kompatibla koduppdateringar. En hämtad koduppdatering kan börja gälla först nästa gång appen startas om, och vissa förbättringar kan bli tillgängliga vid olika tidpunkter på iOS och Android.
 
 **Be On Time 3.0.0 — historisk version.** Informationen under [3.0.0 — historisk hjälp för den distribuerade versionen](#300--historisk-hjälp-för-den-distribuerade-versionen) beskriver den versionen, inklusive dess tidigare PDF-funktion och manuella sparande av klassval.
 
