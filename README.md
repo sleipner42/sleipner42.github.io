@@ -10,7 +10,7 @@
 
 ## Hjälp för den nuvarande appen
 
-Be On Time hjälper dig att se skolans schema.
+Be On Time hjälper dig att se skolans schema i mobilen eller direkt på webben på [skolschema-beontime.pion.dev](https://skolschema-beontime.pion.dev), där du även kan söka i [skolkatalogen](https://skolschema-beontime.pion.dev/skolor) eller bläddra bland [Sveriges kommuner](https://skolschema-beontime.pion.dev/kommun) utan konto.
 
 ### Kom igång
 
