@@ -10,7 +10,7 @@
 
 ## Hjälp för den nuvarande appen
 
-Be On Time hjälper dig att se skolans schema i mobilen eller direkt på webben på [skolschema-beontime.pion.dev](https://skolschema-beontime.pion.dev), där du även kan söka i [skolkatalogen](https://skolschema-beontime.pion.dev/skolor) eller bläddra bland [Sveriges kommuner](https://skolschema-beontime.pion.dev/kommun) utan konto.
+Be On Time hjälper dig att se skolans schema i mobilen eller förhandsgranska det på webben på [skolschema-beontime.pion.dev](https://skolschema-beontime.pion.dev), där du även kan söka i [skolkatalogen](https://skolschema-beontime.pion.dev/skolor) eller bläddra bland [Sveriges kommuner](https://skolschema-beontime.pion.dev/skolor#kommuner) utan konto.
 
 ### Kom igång
 
@@ -48,7 +48,7 @@ På Android är säkerhetskopiering av appdata avstängd i appens konfiguration.
 
 ### Om något inte fungerar
 
-**Jag hittar inte skolan.** Prova en kortare del av skolans namn. Skolregistret kan sakna en skola eller innehålla ett äldre namn. Använd skolans ordinarie schemalänk om skolan inte går att hitta. Vid kontakt med oss räcker skolans namn och den offentliga schemalänken — skicka inte elevuppgifter.
+**Jag hittar inte skolan.** Prova en kortare del av skolans namn utan klasskod. Skolor som använder Vklass, SchoolSoft, IST eller kommunal inloggning visas inte i öppna Skola24. Använd skolans ordinarie schemalänk om skolan inte går att hitta. Vid kontakt med oss räcker skolans namn och den offentliga schemalänken — skicka inte elevuppgifter.
 
 **Skolan finns, men ingen klass går att öppna.** Att skolan finns i sökningen betyder inte att den tillåter offentlig schemavisning. Kontrollera internetanslutningen och försök igen senare. Skolan kan ha ändrat sin publicering. Använd skolans ordinarie schema om appen inte kan hämta uppgifterna; försök inte kringgå inloggning eller andra åtkomstbegränsningar.
 
