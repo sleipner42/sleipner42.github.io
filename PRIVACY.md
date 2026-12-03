@@ -4,7 +4,7 @@ Be On Time drivs av Kristoffer Nordström, personuppgiftsansvarig för appens eg
 
 ## Vilken version gäller policyn?
 
-**Be On Time 3.0.8 och 3.0.9 finns på App Store för iPhone och iPad och version 3.0.6 finns på Google Play för Android.** Policyn omfattar även kompatibla koduppdateringar på version 3.0.6 och senare samt widgetstödet i iOS-version 3.0.7 och senare. Widgetstödet ingår inte i 3.0.6. Frivillig användningsstatistik med slumpmässigt nummer finns på iOS från den 19 oktober 2026 och är avstängd tills du väljer "Ja, dela". På Android används inte detta nummer. Senast uppdaterad 2 december 2026.
+**Be On Time 3.0.8 och 3.0.9 finns på App Store för iPhone och iPad och version 3.0.6 finns på Google Play för Android.** Policyn omfattar även kompatibla koduppdateringar på version 3.0.6 och senare samt widgetstödet i iOS-version 3.0.7 och senare. Widgetstödet ingår inte i 3.0.6. Frivillig användningsstatistik med slumpmässigt nummer finns på iOS från den 19 oktober 2026 och är avstängd tills du väljer "Ja, dela". På Android används inte detta nummer. Senast uppdaterad 3 december 2026.
 
 **Be On Time 3.0.0 — historisk version.** Avsnittet om 3.0.0 nedan beskriver den äldre PDF-funktionen och ska inte läsas som en beskrivning av den nuvarande versionen.
 
