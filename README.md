@@ -34,7 +34,7 @@ Från iOS-version 3.0.7 kan du på enheter med iOS 17 eller senare visa nästa l
 2. Välj om widgeten ska visa **endast tider** eller även **ämne och sal** via kortet på schemaskärmen eller under **Inställningar**.
 3. Lägg till Be On Time från iOS widgetgalleri på hemskärmen.
 
-Du kan när som helst ändra detaljnivå eller stänga av widgeten under **Inställningar**. Widgeten använder en lokalt sparad bild av den aktuella veckans senast hämtade schema (giltig i högst 24 timmar och aldrig längre än aktuell vecka i svensk tid) och gör inga egna nätverksanrop. Öppna appen för att hämta eller uppdatera schemat. Om du stänger av widgeten eller väljer **Glöm sparat schema** stängs delningen av och det delade underlaget raderas; iOS styr dock när en tidigare visad widgetbild uppdateras på hemskärmen.
+Du kan när som helst ändra detaljnivå eller stänga av widgeten under **Inställningar**. Widgeten använder en lokalt sparad bild av den aktuella veckans senast hämtade schema (giltig under aktuell kalendervecka i svensk tid) och gör inga egna nätverksanrop. Öppna appen för att hämta eller uppdatera schemat. Om du stänger av widgeten eller väljer **Glöm sparat schema** stängs delningen av och det delade underlaget raderas; iOS styr dock när en tidigare visad widgetbild uppdateras på hemskärmen.
 
 ### Originalschema och uppdateringar
 
