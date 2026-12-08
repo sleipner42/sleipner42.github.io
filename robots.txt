@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://getsplitright.com/sitemap.xml
-
-# Plain-text summary for assistants and other automated readers:
-# https://getsplitright.com/llms.txt
+Sitemap: https://sleipner42.github.io/sitemap.xml

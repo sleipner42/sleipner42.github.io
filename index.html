@@ -1,47 +1,167 @@
-<!DOCTYPE html>
-<!-- site hosted on Pion; deploy check 2026-09-23 #2 -->
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="google-site-verification" content="1lDOt4ttHCyqGUuEALnFq2EWJutFiNemuYg7s72okxM">
   <meta name="google-site-verification" content="SHmMq7oTrYkOE81P-z6YtpDVkb6mIVSQVb0fka1qCS0">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Splitright is a free app for splitting shared costs in a group with no sign-up and no ads. Get it for iPhone or Android, plus help with group codes, currencies and settling up.">
-  <link rel="canonical" href="https://www.getsplitright.com/">
-  <title>Splitright support &mdash; group codes, currencies, fixes</title>
+  <title>Apps and Support | Skolschema Be On Time &amp; Splitright</title>
+  <meta name="description" content="Official websites, support documentation and store links for Skolschema Be On Time (Swedish school timetables) and Splitright (group expense splitting).">
+  <link rel="canonical" href="https://sleipner42.github.io/">
   <style>
-    :root{color-scheme:light;--ink:#17202a;--muted:#536273;--brand:#175c8c;--wash:#eef6fa;--line:#d7e1e8}*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:#fff}header,main,footer{max-width:960px;margin:auto;padding:0 1.25rem}header{padding-top:4rem;padding-bottom:2.5rem}h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:.2rem 0 1rem;letter-spacing:-.04em}h2{margin-top:2.5rem;line-height:1.2}h3{margin-bottom:.25rem}p{max-width:70ch}.tag{color:var(--brand);font-weight:700;letter-spacing:.08em;text-transform:uppercase}.intro{font-size:1.2rem;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}.card{border:1px solid var(--line);border-radius:12px;padding:1.2rem;background:#fff}.band{background:var(--wash);padding:1rem 1.25rem;border-radius:12px;margin:1.5rem 0}a{color:var(--brand);font-weight:650}dt{font-weight:700;margin-top:1.3rem}dd{margin:.25rem 0 0;color:var(--muted)}.getlinks{font-size:1.05rem;margin:.6rem 0}footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.5rem;padding-bottom:3rem;color:var(--muted)}:focus-visible{outline:3px solid #e6a400;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f6f7fb;
+      color: #1b1d29;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 50rem;
+      margin: 0 auto;
+      padding: 3.25rem 1.25rem 3.5rem;
+    }
+    header {
+      padding-bottom: 1.75rem;
+    }
+    h1 {
+      font-size: 1.8rem;
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.55rem;
+    }
+    .lead {
+      margin: 0;
+      color: #5b5f73;
+      max-width: 60ch;
+    }
+    .directory {
+      background: #ffffff;
+      border: 1px solid #dce1f0;
+      border-radius: 0.9rem;
+      overflow: hidden;
+    }
+    .entry {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+      gap: 1.75rem;
+      padding: 1.5rem 1.6rem;
+      border-top: 1px solid #dce1f0;
+    }
+    .entry:first-child {
+      border-top: 0;
+    }
+    h2 {
+      font-size: 1.18rem;
+      line-height: 1.3;
+      margin: 0 0 0.45rem;
+    }
+    .meta {
+      margin: 0;
+      color: #5b5f73;
+    }
+    .links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.52rem;
+    }
+    .links li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.15rem 0.55rem;
+    }
+    .links a {
+      white-space: nowrap;
+    }
+    a {
+      color: #2a4bd7;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 500;
+    }
+    a:hover {
+      color: #1f3bb3;
+    }
+    a:focus-visible {
+      outline: 3px solid #2a4bd7;
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+    .note {
+      color: #5b5f73;
+    }
+    footer {
+      margin-top: 1.5rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid #dce1f0;
+      color: #5b5f73;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1.25rem;
+    }
+    footer p {
+      margin: 0;
+    }
+    @media (max-width: 640px) {
+      .wrap {
+        padding-top: 2rem;
+        padding-bottom: 2.5rem;
+      }
+      .entry {
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+        padding: 1.25rem 1.2rem;
+      }
+    }
   </style>
 </head>
 <body>
-<header>
-  <p class="tag">Splitright support</p>
-  <h1>Share expenses.<br>Keep it simple.</h1>
-  <p class="intro">Splitright helps friends, families and teams record shared expenses and settle up in one group. No account is required.</p>
-  <div class="band">
-    <p><strong>Sent here by a friend?</strong> Splitright is a free app for splitting shared costs in a group. There is no sign-up: whoever has the group code is in. No ads, no accounts.</p>
-    <p class="getlinks"><a href="https://apps.apple.com/us/app/splitright-split-expenses/id6608980374">Get Splitright for iPhone and iPad</a> &middot; <a href="https://play.google.com/store/apps/details?id=com.splitright.app">Get Splitright for Android</a></p>
-    <p>Or <a href="/splitright">read what Splitright does</a> first. Joining a group? Open the invite link on your phone, or enter the code in the app.</p>
+  <div class="wrap">
+    <header>
+      <h1>Apps and Support</h1>
+      <p class="lead">Direct links to the official websites, privacy documentation and store listings for Skolschema Be On Time and Splitright.</p>
+    </header>
+
+    <main class="directory">
+      <section class="entry" aria-labelledby="bot-heading" lang="sv">
+        <div>
+          <h2 id="bot-heading">Skolschema Be On Time</h2>
+          <p class="meta">Svensk skolschemaapp och webbkatalog med 2 933 öppna Skola24-skolor i 221 kommuner, veckovy och hemskärmswidget. Appen är fristående och inte ansluten till Skola24.</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://skolschema-beontime.pion.dev/">skolschema-beontime.pion.dev</a> <span class="note">Sök skola och klass</span></li>
+          <li><a href="https://skolschema-beontime.pion.dev/skolor">Alla 2 933 öppna skolor per kommun</a></li>
+          <li><a href="https://skolschema-beontime.pion.dev/support">Support</a> <span class="note" aria-hidden="true">&middot;</span> <a href="https://skolschema-beontime.pion.dev/integritet">Integritetspolicy</a> <span class="note" aria-hidden="true">&middot;</span> <a href="/be-on-time-support/">Statisk supportöversikt</a></li>
+          <li><a href="https://apps.apple.com/se/app/skolschema-be-on-time/id924927114">App Store (iPhone och iPad)</a> <span class="note" aria-hidden="true">&middot;</span> <a href="https://play.google.com/store/apps/details?id=com.sleipner42.beontime">Google Play (Android)</a></li>
+        </ul>
+      </section>
+
+      <section class="entry" aria-labelledby="sr-heading">
+        <div>
+          <h2 id="sr-heading">Splitright</h2>
+          <p class="meta">Free group expense-splitting app for iPhone, iPad and Android. Create or join a shared group by six-character code with no user account required.</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.getsplitright.com/">www.getsplitright.com</a> <span class="note">Official support site and calculators</span></li>
+          <li><a href="https://www.getsplitright.com/splitright">About Splitright</a> <span class="note" aria-hidden="true">&middot;</span> <a href="https://www.getsplitright.com/bill-split-calculator">Bill split calculator</a></li>
+          <li><a href="https://www.getsplitright.com/splitright-privacy">Privacy information</a> <span class="note" aria-hidden="true">&middot;</span> <a href="https://www.getsplitright.com/splitright-terms">Terms and acceptable use</a></li>
+          <li><a href="https://apps.apple.com/us/app/splitright-split-expenses/id6608980374">App Store (iPhone and iPad)</a> <span class="note" aria-hidden="true">&middot;</span> <a href="https://play.google.com/store/apps/details?id=com.splitright.app">Google Play (Android)</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Support contact: <a href="mailto:cornelis@andonvending.com">cornelis@andonvending.com</a></p>
+      <p>No cookies or third-party analytics on this page.</p>
+    </footer>
   </div>
-</header>
-<main>
-  <section aria-labelledby="start"><h2 id="start">Getting started</h2><div class="grid"><article class="card"><h3>1. Create or join</h3><p>Create a group or enter the group code shared by its members. A code is the access credential for that group—treat it like a password.</p></article><article class="card"><h3>2. Add expenses</h3><p>Choose who paid, who participated and the currency. Splitright calculates balances and settlements for the group.</p></article><article class="card"><h3>3. Settle up</h3><p>Review who owes whom and record settlements when your group pays back.</p></article></div></section>
-  <section aria-labelledby="first-expense">
-    <h2 id="first-expense">Try one shared expense</h2>
-    <p>Example: Ben pays $48 for lunch with three friends. Split equally, each share is $12 and Ben is owed $36. Create your group, add its members, then enter your first expense.</p>
-    <video aria-label="Web preview showing how to add and split a shared expense in Splitright" controls playsinline preload="none" poster="splitright-first-expense-poster.jpg" width="320" style="display:block;width:100%;max-width:320px;aspect-ratio:9/16;height:auto;object-fit:cover">
-      <source src="splitright-first-expense.mp4" type="video/mp4">
-      Your browser does not support embedded video. The example above explains the expense split.
-    </video>
-    <p><small>Example group shown in a web preview; no real group data.</small></p>
-    <p class="getlinks"><a href="https://apps.apple.com/us/app/splitright-split-expenses/id6608980374">Get Splitright for iPhone and iPad</a> &middot; <a href="https://play.google.com/store/apps/details?id=com.splitright.app">Get Splitright for Android</a></p>
-  </section>
-  <section aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2><dl><dt>What are group codes?</dt><dd>Group codes grant access to a shared group. Anyone with a code may be able to view or change that group's content. Share codes only with intended participants; do not post them publicly.</dd><dt>How do I split a bill where people ordered different things?</dt><dd>Give each person their share as an exact amount, put each shared item in with only the people who shared it, and apportion any service charge in proportion to each person’s own subtotal rather than equally. Our guide to <a href="/split-a-restaurant-bill">splitting a restaurant bill</a> works two examples through to the penny.</dd><dt>How do currencies and rates work?</dt><dd>Expenses can use their entered currency. When conversion is needed, Splitright uses rates supplied by FXRatesAPI. Rates can change; check the displayed values before settling.</dd><dt>What happens without an internet connection?</dt><dd>Splitright keeps local data in AsyncStorage so the app can show your archive on your device. Changes that need the shared service require connectivity. Local copies are not a promise of recovery.</dd><dt>Why does Splitright suggest a payment to someone I never shared an expense with?</dt><dd>Because balances are netted: each person becomes a single number, and a shorter route to zero can send money along a chain of debts that cancel out. Nothing is invented — the balance table still adds to zero. See <a href="/settle-group-debts-fewest-payments">settling group debts in fewer payments</a> for the full explanation.</dd><dt>Is my group automatically deleted or exported?</dt><dd>No. There is currently no automatic retention schedule, group deletion, or data export feature. Do not rely on Splitright as your only record.</dd><dt>Which devices are supported?</dt><dd>Splitright supports iPhone and iPad on iOS 16.4 and later, and Android phones and tablets on Android 7.0 and later. Both are published: <a href="https://apps.apple.com/us/app/splitright/id6608980374">App Store</a> and <a href="https://play.google.com/store/apps/details?id=com.splitright.app">Google Play</a>.</dd><dt>Can I use Splitright without an account?</dt><dd>Yes. There is currently no account or sign-in system. Access is based on the group code. If you are weighing that model up against a spreadsheet or an account-based app, we wrote a longer piece on <a href="/split-expenses-without-an-account">splitting expenses without making anyone sign up</a>, including the trade-offs a group code brings.</dd></dl></section>
-  <section aria-labelledby="troubleshooting"><h2 id="troubleshooting">Troubleshooting</h2><div class="band"><p><strong>Can’t join?</strong> Check the code character-by-character, ask the group owner for a current code, and check your connection.</p><p><strong>Balances look wrong?</strong> Check payer, participants, currency and exchange rate on each expense, then refresh.</p><p><strong>Missing local data?</strong> Avoid uninstalling or clearing app storage. Local archive data can be lost and is not guaranteed to be recoverable.</p></div></section>
-  <section aria-labelledby="contact"><h2 id="contact">Need more help?</h2><p>Email <a href="mailto:cornelis@andonvending.com">cornelis@andonvending.com</a>. For information about data and requests, read the <a href="/splitright-privacy">Splitright privacy information</a>. For the rules that apply to shared group content, read the <a href="/splitright-terms">terms and acceptable use policy</a>.</p></section>
-</main>
-<footer><p>Splitright Support</p><p><a href="/splitright">About Splitright</a> · <a href="/rent-split-calculator">Rent split calculator</a> · <a href="/sv/dela-notan-kalkylator" hreflang="sv" lang="sv">Dela notan-kalkylator (svenska)</a> · <a href="/split-expenses-in-different-currencies">Splitting expenses in different currencies</a> &middot; <a href="/split-a-restaurant-bill">Splitting a restaurant bill</a> · <a href="/settle-group-debts-fewest-payments">Settling debts in fewer payments</a> · <a href="/sv/dela-utgifter" hreflang="sv" lang="sv">Dela utgifter (svenska)</a> &middot; <a href="/sv/dela-hyra" hreflang="sv" lang="sv">Dela hyra (svenska)</a> · <a href="/split-expenses-without-an-account">Splitting expenses without accounts</a> · <a href="/splitwise-alternative-no-account">A Splitwise alternative with no account</a> · <a href="/split-rent-unevenly">Splitting rent unevenly</a> · <a href="/splitright-privacy">Privacy information</a> · <a href="/splitright-terms">Terms and acceptable use</a> · Contact <a href="mailto:cornelis@andonvending.com">cornelis@andonvending.com</a></p></footer>
 </body>
 </html>
-
-

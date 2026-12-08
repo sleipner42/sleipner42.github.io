@@ -100,8 +100,8 @@ That report was not written by us and cannot be edited by us.
 
 ## Languages
 
-The app interface is available in English and Swedish in version 1.5, live on the App Store and
-Google Play. Amounts are formatted with the device's own locale and currency. The website is
+The app interface is available in English and Swedish (version 1.6 on the App Store and version 1.5
+on Google Play). Amounts are formatted with the device's own locale and currency. The website is
 in English apart from three Swedish pages,
 https://getsplitright.com/sv/dela-utgifter.html, https://getsplitright.com/sv/dela-hyra.html and
 https://getsplitright.com/sv/dela-notan-kalkylator.html
