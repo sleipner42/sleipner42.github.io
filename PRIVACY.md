@@ -4,7 +4,7 @@ Be On Time drivs av Kristoffer Nordström, personuppgiftsansvarig för appens eg
 
 ## Vilken version gäller policyn?
 
-**Be On Time 3.0.8 och 3.0.9 finns på App Store för iPhone och iPad och version 3.0.6 och 3.0.7 finns på Google Play för Android.** Policyn omfattar även kompatibla koduppdateringar på version 3.0.6 och senare samt widgetstödet i iOS-version 3.0.7 och senare. Widgetstödet ingår inte i 3.0.6 eller på Android. Frivillig användningsstatistik med slumpmässigt nummer finns på iOS från den 19 oktober 2026 och är avstängd tills du väljer "Ja, dela". På Android används inte detta nummer. Senast uppdaterad 5 december 2026.
+**Be On Time 3.0.8 och 3.0.9 finns på App Store för iPhone och iPad och version 3.0.6 och 3.0.7 finns på Google Play för Android.** Policyn omfattar även kompatibla koduppdateringar på version 3.0.6 och senare samt widgetstödet i iOS-version 3.0.7 och senare. Widgetstödet ingår inte i 3.0.6 eller på Android. Frivillig användningsstatistik med slumpmässigt nummer finns på iOS från den 19 oktober 2026 och är avstängd tills du väljer "Ja, dela". På Android används inte detta nummer. Senast uppdaterad 11 december 2026.
 
 **Be On Time 3.0.0 — historisk version.** Avsnittet om 3.0.0 nedan beskriver den äldre PDF-funktionen och ska inte läsas som en beskrivning av den nuvarande versionen.
 
@@ -41,6 +41,14 @@ Originalvyn kan sparas som normaliserade vektordata i en separat fil i appens do
 ### Schema-ID eller elev-ID
 
 Om den valda skolan stöder det kan du ange ett Schema-ID eller elev-ID. ID:t skickas till Skola24 för att hämta det schema du väljer. Från koduppdateringen för build 11 den 13 september 2026 sparas det stödda ID:t, skolans tekniska val och det senast hämtade veckoschemat i en separat fil i appens dokumentområde på enheten. Filen rymmer ett ID-val med en veckobild av schemauppgifterna, högst 256 KiB, inklusive lektionstider, ämnen, salar och eventuella namn i schematexten. ID-valet finns kvar mellan appstarter tills du ersätter det eller väljer Glöm sparat schema i Inställningar. En sparad vecka återanvänds bara om den är högst 21 dagar gammal och motsvarar den aktuella begärda veckan och året. Annars används det sparade ID:t för att hämta rätt vecka, utan att du behöver ange det igen. Utgångna schemauppgifter kan ligga kvar i filen tills den ersätts eller raderas. Cachen kan vara inaktuell; appen försöker uppdatera via Skola24 när den används med nätverk. ID:t används inte i filnamn, cachenycklar, egna loggar eller analys. På iOS är filen inte undantagen från enhetsbackup; appens radering ändrar inte tidigare säkerhetskopior eller uppgifter hos skolan eller Skola24. Ange inte lösenord, BankID-uppgifter eller personnummer i fältet.
+
+### Kalenderlänk (.ics), Mina scheman och skolmatsedel (från koduppdateringen den 11 december 2026)
+
+Från koduppdateringen den 11 december 2026 på iOS 3.0.9 och Android 3.0.7 kan du öppna en egen kalenderlänk (.ics via `https://`, `webcal://` eller `webcals://`, högst 1 MiB) från exempelvis Skola24, SchoolSoft, Vklass eller TimeEdit, spara upp till åtta scheman lokalt i **Mina scheman** (offentlig klass, stött Schema-ID eller kalenderlänk) samt lägga till en frivillig länk till skolans offentliga matsedel (Skolmaten, Matilda, Mashie, Skolmat.info eller Mateo).
+
+Appen ansluter direkt från din enhet till den kalender- eller matsedelsadress du själv anger. Den externa kalender- eller matsedelstjänsten tar emot vanlig anslutningsinformation såsom IP-adress och appens klientbeteckning enligt sina egna villkor. Kalenderlänken (inklusive eventuella privata prenumerationsnycklar i länken), ditt valda kortnamn, matsedelslänken och lokalt cachade veckor (högst 16 favoritveckor och sammanlagt 1 MiB som återanvänds i högst 21 dagar, samt högst 6 matsedelsveckor och sammanlagt 192 KiB som återanvänds i högst 14 dagar) sparas endast lokalt i appens dokumentområde på enheten. Dessa länkar, kortnamn och scheman skickas aldrig till våra egna servrar, felrapporter eller analys. På iOS kan ett aktivt `.ics`-schema även visas i den lokala hemskärmswidgeten enligt dina widgetinställningar ovan.
+
+Du kan när som helst ta bort enskilda sparade scheman eller matsedeln i Inställningar. Väljer du **Glöm sparat schema** i Inställningar raderas samtliga sparade scheman i Mina scheman, kalenderlänkar, veckocachar och den sparade matsedeln på enheten. Filerna ligger i appens dokumentområde och är på iOS inte undantagna från enhetsbackup; tidigare säkerhetskopior hanteras separat från appens radering.
 
 ### Frivillig widget på iOS (från version 3.0.7)
 
